@@ -6,7 +6,9 @@ Um painel para comparar evidências de leitura e entender quando os dados permit
 
 ## Experimente
 
-Baixe os arquivos do repositório e abra `index.html` no navegador. Selecione **Inconclusivos** e abra **Ver evidência** nos dois cartões. Em um deles, o registro só identifica o formulário. No outro, a leitura cobre apenas a página inicial.
+[**Abra a demonstração no navegador →**](https://zGabrielx.github.io/helow-dork-demo/)
+
+Também funciona offline: baixe os arquivos do repositório e abra `index.html` no navegador. Selecione **Inconclusivos** e abra **Ver evidência** nos dois cartões. Em um deles, o registro só identifica o formulário. No outro, a leitura cobre apenas a página inicial.
 
 ## Como foi feito
 
